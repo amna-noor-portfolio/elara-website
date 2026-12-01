@@ -53,6 +53,20 @@ export default function App() {
           </div>
         </section>
 
+        <section className="section button-showcase" id="buttons">
+          <div className="button-showcase-copy">
+            <span className="eyebrow">INTERACTIVE COMPONENTS</span>
+            <SplitText as="h2" className="section-title" text="Buttons, made with purpose." />
+            <p>One reusable Button component, styled through props. Choose an action and explore the ELARA collection.</p>
+          </div>
+          <div className="button-showcase-actions" aria-label="Button component variants">
+            <Button text="Explore products" color="brass" href="#products" />
+            <Button text="Meet our team" color="ink" href="#team" />
+            <Button text="Our story" color="sand" href="#story" />
+            <Button text="About the studio" color="ghost" href="#about" />
+          </div>
+        </section>
+
         <section className="story" id="story" ref={storyRef}>
           <motion.div className="story-media" initial={{ clipPath: 'inset(0 100% 0 0)' }} whileInView={{ clipPath: 'inset(0 0% 0 0)' }} viewport={{ once: true }} transition={{ duration: 1.4, ease: [0.77, 0, 0.175, 1] }}>
             <motion.div className="story-parallax" style={{ y: storyY }}>
