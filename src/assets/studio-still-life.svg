@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Handmade ceramic vases and a bowl in an arched niche">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf5ef"/><stop offset="1" stop-color="#f2d3bc"/></linearGradient>
+    <linearGradient id="niche" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16444c"/><stop offset="1" stop-color="#0e2f35"/></linearGradient>
+    <linearGradient id="clay" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2d3bc"/><stop offset="0.6" stop-color="#e2b894"/><stop offset="1" stop-color="#c8963e"/></linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fbf5ef"/><stop offset="0.65" stop-color="#f2d3bc"/><stop offset="1" stop-color="#d9ae88"/></linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2b25e"/><stop offset="1" stop-color="#9a6f24"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9c2a4"/><stop offset="1" stop-color="#d4a982"/></linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf5ef" stop-opacity="0.22"/><stop offset="1" stop-color="#fbf5ef" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#wall)"/>
+  <path d="M170 890V420a230 230 0 0 1 460 0v470z" fill="url(#niche)"/>
+  <path d="M170 890V420a230 230 0 0 1 460 0v470z" fill="none" stroke="#c8963e" stroke-width="3" opacity="0.7"/>
+  <polygon points="250,200 420,200 560,890 330,890" fill="url(#light)"/>
+  <rect y="880" width="800" height="120" fill="url(#floor)"/>
+  <rect y="880" width="800" height="4" fill="#c8963e" opacity="0.55"/>
+  <g opacity="0.28" fill="#0e2f35"><ellipse cx="330" cy="888" rx="70" ry="9"/><ellipse cx="480" cy="888" rx="95" ry="10"/><ellipse cx="225" cy="888" rx="60" ry="8"/></g>
+  <g stroke="#c8963e" stroke-width="3.5" fill="none" stroke-linecap="round">
+    <path d="M330 470C318 380 290 330 262 270"/><path d="M334 470C345 390 372 340 400 280"/><path d="M332 470C330 400 336 330 332 250"/>
+  </g>
+  <g fill="#f2d3bc"><ellipse cx="270" cy="285" rx="9" ry="16" transform="rotate(-25 270 285)"/><ellipse cx="396" cy="296" rx="9" ry="16" transform="rotate(22 396 296)"/><ellipse cx="333" cy="262" rx="8" ry="15"/><ellipse cx="292" cy="338" rx="8" ry="14" transform="rotate(-30 292 338)"/><ellipse cx="372" cy="350" rx="8" ry="14" transform="rotate(28 372 350)"/></g>
+  <path d="M302 880C250 800 250 650 300 565L310 478h40l10 87c50 85 50 235-2 315z" fill="url(#clay)"/>
+  <rect x="302" y="466" width="56" height="14" rx="7" fill="url(#brass)"/>
+  <path d="M440 705C400 722 385 760 385 805c0 50 38 75 90 75s90-25 90-75c0-45-15-83-55-100v-35h-60z" fill="url(#cream)"/>
+  <rect x="436" y="662" width="68" height="12" rx="6" fill="url(#brass)"/>
+  <path d="M168 842h112c0 26-24 38-56 38s-56-12-56-38z" fill="url(#brass)"/>
+  <ellipse cx="224" cy="842" rx="56" ry="9" fill="#9a6f24"/>
+  <path d="M350 600c18 70 20 150 6 270" stroke="#fbf5ef" stroke-opacity="0.35" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M410 760c-14 22-14 52 0 80" stroke="#fff" stroke-opacity="0.5" stroke-width="6" fill="none" stroke-linecap="round"/>
+</svg>
